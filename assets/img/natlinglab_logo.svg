@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="NatLingLab — Natural Linguistics Lab, AMU Poznań">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f6f33"/>
+      <stop offset="45%" stop-color="#55744a"/>
+      <stop offset="80%" stop-color="#7d6a70"/>
+      <stop offset="100%" stop-color="#8d6172"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg)"/>
+  <!-- Subtle oscillogram line matching NatLingLab motif -->
+  <path d="M0 330 Q 120 315 200 330 T 380 330 T 560 330 T 800 330" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+  <!-- Authentic NLL rounded square emblem -->
+  <rect x="330" y="66" width="140" height="140" rx="28" fill="#3b6630" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+  <text x="400" y="152" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="800" font-size="56" letter-spacing="2" fill="#ffffff">NLL</text>
+  <rect x="356" y="174" width="88" height="9" rx="4.5" fill="#f0b8c8"/>
+  <!-- Brand wordmark -->
+  <text x="400" y="266" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="600" font-size="48" fill="#ffffff">Nat<tspan font-style="italic" fill="#f5d0dc">Ling</tspan>Lab</text>
+  <text x="400" y="308" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="500" font-size="20" letter-spacing="1.5" fill="#ffffff" fill-opacity="0.9">NATURAL LINGUISTICS LAB · AMU POZNAŃ</text>
+</svg>

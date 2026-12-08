@@ -20,6 +20,6 @@ social: true # includes social icons at the bottom of the page
 
 🔬 In my research I employ corpus-based and NLP methods in Python to analyze phonological data and study early language acquisition. Additionally, I use Scopus-based bibliometric techniques to detect research trends and quantify academic impact.
 
-🤖 I am passionate about integrating artificial intelligence and automation into research workflows. I build custom AI agents and n8n-based automation pipelines that streamline data collection, processing, and analysis. This technical approach allows me to enhance research reproducibility, reduce manual effort, and explore the creative potential of AI-assisted linguistic research. Check my latest project :)
+🤖 I am passionate about integrating artificial intelligence and automation into research workflows. I build custom AI agents and automation pipelines that streamline data collection, processing, and verification. Currently, I work as a Research Assistant at the Faculty of Modern Languages and Literatures (AMU Poznań), serve as **Data Analyst for Macro-Level EU Language Policies** in Work Package 7 of the Horizon Europe project [**FOSTERLANG**](https://fosterlang.al.uw.edu.pl/) (see my [projects](/projects/) and the upcoming [Multilingual Policies Forum, March 2027 in Poznań](https://fosterlang.al.uw.edu.pl/multilingual-policies-forum-march-2027-poznan/)), and work as **Lab Assistant** at **NatLingLab (Natural Linguistics Lab, AMU Poznań)**.
 
 🌍 Beyond academia, I enjoy theatre and cinema, and spending time hiking in the mountains.
