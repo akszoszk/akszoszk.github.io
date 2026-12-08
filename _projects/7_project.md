@@ -2,7 +2,7 @@
 layout: page
 title: "FOSTERLANG (WP7): Macro-Level EU Language Policies"
 description: "Data Analyst for Macro-Level EU Language Policies — comparative templates, coding workflow, and verification pipeline across 30 European countries"
-img: assets/img/fosterlang_logo.png
+img: assets/img/fosterlang_card.png
 importance: 2
 category: work
 related_publications: false

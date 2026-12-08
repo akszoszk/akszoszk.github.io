@@ -1,17 +1,18 @@
-<div class="grid-sizer"></div>
-<div class="grid-item">
-  <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
-    <div class="card hoverable">
+<div class="project-card-col">
+  <a class="project-card-link" href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
+    <div class="card hoverable h-100">
       {% if project.img %}
-        {%
-          include figure.liquid
-          path=project.img
-          sizes = "250px"
-          alt="project thumbnail"
-        %}
+        <div class="project-thumb">
+          {%
+            include figure.liquid
+            path=project.img
+            sizes="(min-width: 600px) 380px, 100vw"
+            alt="project thumbnail"
+          %}
+        </div>
       {% endif %}
       <div class="card-body">
-        <h2 class="card-title text-lowercase">{{ project.title }}</h2>
+        <h2 class="card-title">{{ project.title }}</h2>
         <p class="card-text">{{ project.description }}</p>
         <div class="row ml-1 mr-1 p-0">
           {% if project.github %}

@@ -2,7 +2,7 @@
 layout: page
 title: "NatLingLab: Natural Linguistics Lab"
 description: "Lab Assistant at NatLingLab (Natural Linguistics Lab, Adam Mickiewicz University, Poznań) — corpus-based (mor)phonotactics and Natural Linguistics"
-img: assets/img/natlinglab_logo.svg
+img: assets/img/natlinglab_logo.png
 importance: 1
 category: work
 related_publications: false
