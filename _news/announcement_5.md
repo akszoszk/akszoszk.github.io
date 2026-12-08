@@ -6,7 +6,7 @@ inline: false
 related_posts: false
 ---
 
-As a Research Assistant at the Faculty of Modern Languages and Literatures (Adam Mickiewicz University, Poznań), I currently serve as **Data Analyst for Macro-Level EU Language Policies** within Work Package 7 (*Effective Multilingualism Policies*) of the Horizon Europe project [**FOSTERLANG**](https://fosterlang.al.uw.edu.pl/) (*Fostering Linguistic Capital: A Roadmap for Reversing the Diversity Crisis and Activating Societal Benefits in Europe*, Grant Agreement No. 101178387).
+As a Research Assistant at the Faculty of Modern Languages and Literatures (Adam Mickiewicz University, Poznań), I have served since the project's launch as **Data Analyst for Macro-Level EU Language Policies** within Work Package 7 (*Effective Multilingualism Policies*) of the Horizon Europe project [**FOSTERLANG**](https://fosterlang.al.uw.edu.pl/) (*Fostering Linguistic Capital: A Roadmap for Reversing the Diversity Crisis and Activating Societal Benefits in Europe*, Grant Agreement No. 101178387).
 
 Comparing national language policies across **30 European jurisdictions** (all EU-27 member states plus Norway, Switzerland, and the United Kingdom) presents a classic data-engineering and methodological challenge: legal systems differ widely in structure, terminology, and multilingual governance, yet cross-country policy synthesis requires consistent coding rules, transparent primary-source traceability, and auditable outputs.
 

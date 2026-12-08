@@ -3,7 +3,7 @@ layout: page
 title: Bibliometric Analysis (Scopus databasa)
 description: Scopus-indexed publications in corpus linguistics
 img: assets/img/coverproject2.jpg
-importance: 3
+importance: 4
 category: work
 related_publications: false
 ---

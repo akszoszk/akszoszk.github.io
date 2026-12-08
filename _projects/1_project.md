@@ -3,7 +3,7 @@ layout: page
 title: PhD project
 description: A comparative study of consonant clusters in Germanic and Slavic languages
 img: assets/img/project1.jpg
-importance: 2
+importance: 3
 category: work
 related_publications: false
 ---
