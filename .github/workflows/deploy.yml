@@ -33,13 +33,18 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
-      - name: Install and Build 🔧
+      - name: Install system deps & tools 🔧
         run: |
-          pip3 install --break-system-packages --upgrade jupyter || pip3 install --upgrade jupyter
-          npm install -g mermaid.cli
+          sudo apt-get update
+          sudo apt-get install -y imagemagick
+          pip3 install --break-system-packages --upgrade jupyter || true
           npm install -g purgecss
+      - name: Build Jekyll site 🏗️
+        run: |
           export JEKYLL_ENV=production
           bundle exec jekyll build --lsi
+      - name: Run PurgeCSS 🧹
+        run: |
           purgecss -c purgecss.config.js
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
