@@ -11,7 +11,7 @@ related_publications: false
 <div class="row">
     <div class="col-sm-12 mt-4 mt-md-0">
 
-        <p><strong>Website:</strong> <em>Coming soon &mdash; public URL will be added upon launch.</em><!-- TODO: Replace with live NAD Atlas link when deployed --></p>
+        <p><strong>Live Application:</strong> <a href="https://akszoszk.github.io/nad-atlas/" target="_blank" rel="noopener"><strong>https://akszoszk.github.io/nad-atlas/</strong></a> &nbsp;&middot;&nbsp; <strong>Source Code &amp; Data:</strong> <a href="https://github.com/akszoszk/nad-atlas" target="_blank" rel="noopener">github.com/akszoszk/nad-atlas</a></p>
 
         <p><strong>NAD Atlas</strong> is a modern, fully static web platform for cross-linguistic phonotactic research built around <strong>Net Auditory Distance (NAD)</strong> within <strong>Beats-and-Binding (B&amp;B) Phonology</strong> (Dziubalska-Kołaczyk, 2002, 2009, 2014, 2019). Developed at Adam Mickiewicz University in Poznań, NAD Atlas builds directly on the pioneering AMU NAD Phonotactic Calculator (v1; Dziubalska-Kołaczyk, Pietrala, Aperliński, &amp; Krynicki, 2014), preserving <strong>100% computational parity (42/42 automated verification tests)</strong> while expanding coverage from 11 manually curated UAM reference profiles to <strong>2,186 world languages</strong> (including <strong>2,181 geolocated languages</strong> on an interactive world map).</p>
 
@@ -105,7 +105,7 @@ related_publications: false
         </div>
 
         <h5 class="mt-4">2. AccStack / BootLoops-Inspired Provenance &amp; Validation Protocol</h5>
-        <p>Adapting open-provenance and verification principles from <a href="https://accstack.org/" target="_blank" rel="noopener"><strong>AccStack</strong></a> (Schwartz, Ryan, Gordon, Pater, &amp; Hyman, 2026) and <a href="https://bootloops.ai/" target="_blank" rel="noopener"><strong>BootLoops</strong></a> (Schwartz, 2026), NAD Atlas scales across world phonological inventories with reproducible computational safeguards:</p>
+        <p>Adapting open-provenance and verification principles from <a href="https://accstack.org/" target="_blank" rel="noopener"><strong>AccStack</strong></a> (Schwartz, Ryan, Gordon, Pater, &amp; Hyman, 2026) and <a href="https://bootloops.ai/" target="_blank" rel="noopener"><strong>BootLoops</strong></a> (<a href="https://github.com/BootLoops-ai/bootloops" target="_blank" rel="noopener">@BootLoops-ai</a>; Schwartz, 2026), NAD Atlas scales across world phonological inventories with reproducible computational safeguards:</p>
         <ul>
             <li><strong>Deterministic Feature Mapping:</strong> MOA, POA, and S/O values for all 2,175 <strong>PHOIBLE 2.0</strong> languages (Moran &amp; McCloy, 2019) are computed deterministically from PHOIBLE's 37 distinctive features via auditable scripts and linked to <strong>Glottolog 5.3</strong> (Hammarström et al., 2026) coordinates and primary source grammars.</li>
             <li><strong>Planted-Truth Validation:</strong> The deterministic mapper was audited against manually curated UAM Polish (<code>pl-new</code>) and English (<code>eng-new</code>) inventories, achieving <strong>100% agreement (43/43 overlapping phonemes across SON, MOA, and POA)</strong>, alongside <strong>42/42 automated parity tests</strong> matching the original AMU NAD Calculator (<code>apiejh/kalkulator_NAD</code>).</li>
