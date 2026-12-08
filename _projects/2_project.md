@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Bibliometric Analysis (Scopus databasa)
+title: Bibliometric Analysis (Scopus database)
 description: Scopus-indexed publications in corpus linguistics
 img: assets/img/coverproject2.jpg
 importance: 5
@@ -10,7 +10,7 @@ related_publications: false
 
 <div class="row">
     <div class="col-sm-12 mt-4 mt-md-0">
-    <p>This project employs a scoping review framework (Munn et al. 2018) combined with quantitative bibliometric metrics to analyze all Scopus‑indexed publications from 2010 to 2020. It aims to identify the corpus types most frequently used, determine which languages receive the greatest research focus, idenify the main subfields of linguistics that utilize corpus methods, map temporal trends and emerging knowledge gaps, and highlight the notable underrepresentation of phonetic and phonological studies in corpus‑based research.</p>
+    <p>This project employs a scoping review framework (Munn et al. 2018) combined with quantitative bibliometric metrics to analyze all Scopus‑indexed publications from 2010 to 2020. It aims to identify the corpus types most frequently used, determine which languages receive the greatest research focus, identify the main subfields of linguistics that utilize corpus methods, map temporal trends and emerging knowledge gaps, and highlight the notable underrepresentation of phonetic and phonological studies in corpus‑based research.</p>
         <h4>Methodological Framework</h4>
         <ul>
             <li>Data collection from the Scopus database using a multifaceted search query</li>
@@ -62,5 +62,5 @@ related_publications: false
     </div>
     </div>
         <h4 class="mt-4">Conclusion</h4>
-        <p>This bibliometric analysis highlights the evolving landscape of corpus linguistic research. The findings illuminate the extensive use of written data, underepresenation of certain languages and predominance of the research, mainly on Germanic languages, and the emergence of distinct research streams that collectively inform current scholarly practices and future research directions in the field.</p>
+        <p>This bibliometric analysis highlights the evolving landscape of corpus linguistic research. The findings illuminate the extensive use of written data, underrepresentation of certain languages and predominance of the research, mainly on Germanic languages, and the emergence of distinct research streams that collectively inform current scholarly practices and future research directions in the field.</p>
     </div>
