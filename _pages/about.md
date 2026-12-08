@@ -16,10 +16,10 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-🎓 I am a linguist with a strong technical background, combining linguistic expertise with data-driven and computational methods. My work bridges language and technology to uncover the rules and patterns that shape sound systems across languages.
+🎓 I am a computational linguist and phonologist bridging linguistic theory, data science, and open-science research software — exploring phonotactics, morphonotactics, and cross-linguistic sound patterns.
 
-🔬 In my research I employ corpus-based and NLP methods in Python to analyze phonological data and study early language acquisition. Additionally, I use Scopus-based bibliometric techniques to detect research trends and quantify academic impact.
+🔬 Using Python, corpus linguistics, NLP, and Scopus bibliometrics, I study phonological structure, language acquisition, and research impact. I build interactive, reproducible linguistic tools — including [**NAD Atlas**](https://akszoszk.github.io/nad-atlas/), a Net Auditory Distance calculator and interactive atlas of 2,186 world languages (PHOIBLE 2.0 & Glottolog).
 
-🤖 I am passionate about integrating artificial intelligence and automation into research workflows. I build custom AI agents and automation pipelines that streamline data collection, processing, and verification. Currently, I work as a Research Assistant at the Faculty of Modern Languages and Literatures (AMU Poznań), serve as **Data Analyst for Macro-Level EU Language Policies** in Work Package 7 of the Horizon Europe project [**FOSTERLANG**](https://fosterlang.al.uw.edu.pl/) (see my [projects](/projects/) and the upcoming [Multilingual Policies Forum, March 2027 in Poznań](https://fosterlang.al.uw.edu.pl/multilingual-policies-forum-march-2027-poznan/)), and work as **Lab Assistant** at **NatLingLab (Natural Linguistics Lab, AMU Poznań)**.
+🤖 I design AI-assisted research workflows, custom agents, and web platforms for academic teams. At AMU Poznań, I am a Research Assistant at the Faculty of Modern Languages and Literatures, **Data Analyst for EU Language Policies (WP7)** in the Horizon Europe project [**FOSTERLANG**](https://fosterlang.al.uw.edu.pl/) (see my [projects](/projects/) and the upcoming [Multilingual Policies Forum, March 2027 in Poznań](https://fosterlang.al.uw.edu.pl/multilingual-policies-forum-march-2027-poznan/)), and **Lab Assistant** at **NatLingLab (Natural Linguistics Lab)**.
 
-🌍 Beyond academia, I enjoy theatre and cinema, and spending time hiking in the mountains.
+🌍 Beyond academia, I enjoy theatre, cinema, and hiking in the mountains.
