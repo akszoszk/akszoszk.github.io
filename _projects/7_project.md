@@ -13,7 +13,7 @@ related_publications: false
 
         <p><strong>Role:</strong> Data Analyst for Macro-Level EU Language Policies &mdash; Work Package 7 (<em>Effective Multilingualism Policies</em>), <a href="https://fosterlang.al.uw.edu.pl/" target="_blank">FOSTERLANG</a> (Horizon Europe, Grant Agreement No. 101178387), <a href="https://wn.amu.edu.pl/" target="_blank">Faculty of Modern Languages and Literatures</a>, Adam Mickiewicz University, Poznań.</p>
 
-        <p>Within <a href="https://fosterlang.al.uw.edu.pl/" target="_blank">FOSTERLANG</a> (<em>Fostering Linguistic Capital: A Roadmap for Reversing the Diversity Crisis and Activating Societal Benefits in Europe</em>), I design and maintain the operational data architecture for macro-level comparative language policy research covering 30 European countries (EU-27, Norway, Switzerland, and the United Kingdom). The analytical framework builds on Michele Gazzola's (2021, 2026) Language Policy Instruments (LPI) taxonomy and the FOSTERLANG WP7 Guidelines (De Korne, Szczepaniak-Kozak, &amp; Wąsikiewicz-Firlej, 2026).</p>
+        <p>Within <a href="https://fosterlang.al.uw.edu.pl/" target="_blank">FOSTERLANG</a> (<em>Fostering Linguistic Capital: A Roadmap for Reversing the Diversity Crisis and Activating Societal Benefits in Europe</em>), I design and maintain the operational data architecture for macro-level comparative language policy research covering 30 European countries (EU-27, Norway, the United Kingdom, and Ukraine). The analytical framework builds on Michele Gazzola's (2021, 2026) Language Policy Instruments (LPI) taxonomy and the FOSTERLANG WP7 Guidelines (De Korne, Szczepaniak-Kozak, &amp; Wąsikiewicz-Firlej, 2026).</p>
 
         <h4>Key Contributions &amp; Research Workflow</h4>
         <ul>
